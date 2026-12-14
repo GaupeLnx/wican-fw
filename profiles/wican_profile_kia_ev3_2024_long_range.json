@@ -371,25 +371,6 @@
           "enabled": true,
           "parameters": [
             {
-              "name": "HV_T_16",
-              "expression": "(S53)",
-              "unit": "°C",
-              "class": "temperature",
-              "period": "5000",
-              "min": "-40",
-              "max": "80",
-              "type": "Default",
-              "send_to": "",
-              "onchange": false
-            }
-          ]
-        },
-        {
-          "pid": "220105",
-          "pid_init": "ATAL; ATSH7E4; ATCRA7EC;",
-          "enabled": true,
-          "parameters": [
-            {
               "name": "HV_KWH_R",
               "expression": "((B37 << 8) + B38) *0.002",
               "unit": "KWh",
@@ -3282,7 +3263,7 @@
                 },
                 {
                   "name": "KWH_DISCHARGED",
-                  "expression": "((B53<<24)+(B54<<16)+(B55<<8)+B56)/10",
+                  "expression": "((B53<<24)+(B54<<16)+(B55<<8)+B57)/10",
                   "unit": "kWh",
                   "enabled": true,
                   "onchange": false,
@@ -3579,17 +3560,6 @@
                 {
                   "name": "HV_T_15",
                   "expression": "(S53)",
-                  "unit": "°C",
-                  "enabled": true,
-                  "onchange": false,
-                  "destination_type": "MQTT_Grp",
-                  "class": "temperature",
-                  "min": "-35",
-                  "max": "60"
-                },
-                {
-                  "name": "HV_T_16",
-                  "expression": "(S54)",
                   "unit": "°C",
                   "enabled": true,
                   "onchange": false,
